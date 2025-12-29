@@ -34,4 +34,4 @@ lib/
     └── transactions/      # Logic for Data Persistence (CRUD)
         ├── data/          # Isar Models & Repository Implementation
         ├── domain/        # Pure Entities & Repository Interfaces
-        └── presentation/  # UI, Widgets, and Provider Logic
+        └── presentation/  # UI, Widgets, and Provider Logic# budgettracker
